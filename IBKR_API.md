@@ -1,8 +1,8 @@
 ## Setup
-from ibkr_api.api import IBKR_API
-from ibkr_api.classes.contracts.contract import Contract
-from ibkr_api.classes.stocks.dow30 import Dow30
-from historical_data_types import HistoricalDataType as HDT
+    from ibkr_api.api import IBKR_API
+    from ibkr_api.classes.contracts.contract import Contract
+    from ibkr_api.classes.stocks.dow30 import Dow30
+    from historical_data_types import HistoricalDataType as HDT
 
 ## Get last year of daily prices for XOM
     dow30 = Dow30()
