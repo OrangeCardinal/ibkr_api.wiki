@@ -4,7 +4,14 @@
     from ibkr_api.classes.stocks.dow30 import Dow30
     from historical_data_types import HistoricalDataType as HDT
 
-## Get last year of daily prices for XOM
+## Find All Contracts that Match 'TSLA'
+    request_id, contracts = ibkr.request_matching_symbols('TSLA')
+    for c in contracts:
+        print(c)
+        for deriv_sec_type in c.derivative_security_types:
+            print(deriv_sec_type)
+
+## Get the Last Year of Daily Prices for XOM
     dow30 = Dow30()
     # contract = Contract(symbol="XOM", security_type="STK") - Another way to get a contract
     contract = dow30.XOM()
