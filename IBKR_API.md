@@ -11,6 +11,13 @@
         for deriv_sec_type in c.derivative_security_types:
             print(deriv_sec_type)
 
+## Get the option chains for all Dow 30 Stocks
+    dow30 = Dow30()
+    for stk in dow.stocks():
+        stk = ibkr.request_contract_data(stk)
+        option_chain = ibkr.request_option_chain(stk)
+        print(option_chain)
+
 ## Get the Last Year of Daily Prices for XOM
     dow30 = Dow30()
     # contract = Contract(symbol="XOM", security_type="STK") - Another way to get a contract
