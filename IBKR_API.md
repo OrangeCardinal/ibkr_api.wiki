@@ -6,6 +6,13 @@ This page has several snippets for common tasks that you may want to do with thi
     from ibkr_api.classes.stocks.dow30 import Dow30
     from historical_data_types import HistoricalDataType as HDT
 
+
+## Get all linked accounts (aka 'Family Codes')
+    family_codes = ibkr.request_family_codes()
+    for code in family_codes:
+        desc = "{0} - {1}".format(code['account_id'],code['family_code'])
+        print(desc)
+
 ## Find All Contracts that Match 'TSLA'
     request_id, contracts = ibkr.request_matching_symbols('TSLA')
     for c in contracts:
