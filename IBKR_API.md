@@ -1,3 +1,5 @@
+This page has several snippets for common tasks that you may want to do with this API. 
+
 ## Setup
     from ibkr_api.api import IBKR_API
     from ibkr_api.classes.contracts.contract import Contract
