@@ -13,6 +13,13 @@ This page has several snippets for common tasks that you may want to do with thi
         for deriv_sec_type in c.derivative_security_types:
             print(deriv_sec_type)
 
+## Display Account Positions
+    position_data = ibkr.request_positions()
+    for data in position_data:
+        c = data['contract']
+        desc = "{0:<10} {1:<10} {2:>20} {3:>30}".format(data['account'], c.local_symbol, data['position'], data['average_cost'])
+        print(desc)
+
 ## Get the option chains for all Dow 30 Stocks
     dow30 = Dow30()
     for stk in dow.stocks():
